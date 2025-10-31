@@ -1,0 +1,44 @@
+body{
+    background: rgb(119,128,36, 0.5);
+    background-repeat: no-repeat;
+}
+
+
+h1{
+    color:maroon;
+    font-size: 40px;
+     text-align: center;
+}
+
+h2{
+    color:tomato;
+    font-size: 30px;
+     text-align: center;
+}
+h3{
+    color: lightblue;
+    text-align: center;
+}
+h4{
+    color: aqua;
+    text-align: center;
+}
+p{
+    font-size: 36px;
+    font-family: "Segoe Script";
+    font-weight: 400;
+    color: moccasin;
+}
+
+table{
+   width: 70%;
+    border-collapse: collapse;
+    margin-left: auto;
+    margin-right: auto;
+    font-family: Arial;
+
+}
+td, th{
+     border: 3px  solid  lightblue;
+    padding: 10px;
+}

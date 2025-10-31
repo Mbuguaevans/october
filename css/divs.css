@@ -1,0 +1,15 @@
+.fruits{
+    text-align: center;
+    background-color: purple;
+    color: white;
+    padding: 20px;
+    margin: 20px;
+    font-size: 25px;
+
+}
+.cars{
+    background-color: blue;
+    border: 2px solid grey;
+    text-align: right;
+
+}
